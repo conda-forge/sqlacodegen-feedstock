@@ -1,6 +1,6 @@
 {% set name = "sqlacodegen" %}
-{% set version = "4.0.4" %}
-{% set sha256 = "403b322b22bf5bab9c89e3eb1999005b91164f29e79f8ef7bb461192e0e68118" %}
+{% set version = "5.0.0" %}
+{% set sha256 = "8add845f297f691c1d599a4447350782252b602c4ab70aab4cc0f403bcb3b47b" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
